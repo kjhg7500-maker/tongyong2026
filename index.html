@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>계모임 태국 여행</title>
+<!-- 카카오톡 등에 링크를 보낼 때 보이는 제목·설명 -->
+<meta property="og:title" content="🇹🇭 계모임 태국 여행">
+<meta property="og:description" content="비행기 일정 · 숙소 후보 지도 · 숙소 투표">
+<meta name="theme-color" content="#d9480f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🇹🇭</text></svg>">
+<style>
+  html, body { margin: 0; height: 100%; background: #f7f3ec; overflow: hidden; }
+  /* 앱이 화면 전체를 꽉 채우게 */
+  iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+  /* 앱이 안 뜰 때 누르는 작은 버튼 */
+  #help { position: fixed; right: 12px; bottom: 12px; z-index: 2; display: none; padding: 10px 14px; border-radius: 999px;
+          background: #d9480f; color: #fff; text-decoration: none; font: 14px -apple-system, "Malgun Gothic", sans-serif;
+          box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+</style>
+</head>
+<body>
+<!-- 앱 내용은 구글 앱스 스크립트 웹앱에서 그대로 불러옴. 앱을 고치면 앱스 스크립트에서 새 버전으로 배포만 하면 됨 (이 파일은 안 고쳐도 됨). -->
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbxZhR7QSPl8hhHOFsCnJoT4HEq2zCi4W7P1I8sCC4cjjnmaiKu77KTLs2sXVrq7MNF1/exec"
+        allow="fullscreen; clipboard-write; geolocation" title="계모임 태국 여행"></iframe>
+<a id="help" target="_blank" rel="noopener"
+   href="https://script.google.com/macros/s/AKfycbxZhR7QSPl8hhHOFsCnJoT4HEq2zCi4W7P1I8sCC4cjjnmaiKu77KTLs2sXVrq7MNF1/exec">안 열리면 여기를 눌러요</a>
+<script>
+  // 12초 안에 앱이 안 뜨면 원래 주소로 여는 버튼을 보여 줌
+  var loaded = false;
+  document.getElementById('app').addEventListener('load', function () { loaded = true; });
+  setTimeout(function () { if (!loaded) document.getElementById('help').style.display = 'block'; }, 12000);
+</script>
+</body>
+</html>
